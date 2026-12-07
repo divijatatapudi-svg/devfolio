@@ -1,55 +1,49 @@
+# DevFolio
 
-# DevFolio - Personal Developer Portfolio
+## Description
 
-## About
-
-A responsive personal developer portfolio created using
-HTML5 and CSS3.
-
-This project demonstrates semantic HTML, CSS variables,
-Flexbox, CSS Grid, and responsive media queries.
-
-## Features
-
-- Semantic HTML structure
-- Responsive navigation
-- Custom colour and typography system
-- Flexbox layout
-- CSS Grid project cards
-- Mobile-friendly design
-- Contact links
+A clean, responsive single-page personal portfolio for student developer Divija. It presents a short introduction and links to verified coursework projects.
 
 ## Technologies Used
 
 - HTML5
 - CSS3
-- Git
+- Git and GitHub
 - GitHub Pages
+
+## Features
+
+- Semantic header, main, sections, and footer
+- Responsive project card grid
+- Flexbox header and navigation
+- CSS variables and a consistent design system
+- Accessible navigation and link labels
+- Verified public project links
+- Mobile and desktop layouts
 
 ## Run Locally
 
-1. Clone this repository.
-2. Open the project folder.
-3. Open index.html in your browser.
+Open `index.html` directly in a browser, or serve the folder:
 
-## Live Website
+```bash
+python -m http.server 8000
+```
 
-https://divijatatapudi-svg.github.io/devfolio/
+Then visit `http://localhost:8000`.
 
-## Repository
+## GitHub Repository
 
 https://github.com/divijatatapudi-svg/devfolio
 
-## Featured Projects
+## Live GitHub Pages URL
 
-### 1. Python Practice Collection
-A collection of Python programs covering conditionals,
-loops, functions, and problem-solving.
+https://divijatatapudi-svg.github.io/devfolio/
 
-[View Python Code](https://github.com/divijatatapudi-svg/devfolio/blob/main/projects/python_practice.py)
+## Deployment Instructions
 
-### 2. Matrix Cell Swap
-A Python program that swaps two selected cells
-in a 3 × 3 matrix.
-
-[View Matrix Cell Swap](https://github.com/divijatatapudi-svg/devfolio/blob/main/projects/matrix_cell_swap.py)
+1. Push changes to the `main` branch.
+2. Open the repository on GitHub.
+3. Go to **Settings > Pages**.
+4. Choose **Deploy from a branch**.
+5. Select **main** and **/(root)**.
+6. Save the settings and wait for GitHub Pages to publish.

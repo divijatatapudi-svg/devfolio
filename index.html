@@ -1,172 +1,63 @@
-
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Divija | Developer Portfolio</title>
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Divija's student developer portfolio and selected coursework projects.">
+  <title>Divija | Student Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Divija portfolio home">Divija</a>
+      <nav aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
 
-    <!-- Header -->
-    <header class="site-header">
+  <main>
+    <section class="hero" aria-labelledby="intro-heading">
+      <div>
+        <p class="eyebrow">Student developer</p>
+        <h1 id="intro-heading">Building practical ideas through code.</h1>
+      </div>
+    </section>
 
-        <a href="#top" class="logo">Divija</a>
+    <section id="about" class="content-section" aria-labelledby="about-heading">
+      <p class="section-label">About</p>
+      <h2 id="about-heading">A little about me</h2>
+      <p>I am Divija, a student developer interested in web development and building useful applications through hands-on coursework. I enjoy learning by turning requirements into clear, working projects.</p>
+    </section>
 
-        <nav aria-label="Main navigation">
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
+    <section id="projects" class="content-section" aria-labelledby="projects-heading">
+      <p class="section-label">Selected work</p>
+      <h2 id="projects-heading">Projects</h2>
+      <div class="project-grid">
+        <article class="project-card">
+          <h3>Project Atlas</h3>
+          <p>A coursework application project that combines a Python and web development structure.</p>
+          <a href="https://github.com/divijatatapudi-svg/Project-Atlas" target="_blank" rel="noopener noreferrer" aria-label="View Project Atlas repository on GitHub">View repository <span aria-hidden="true">→</span></a>
+        </article>
 
-    </header>
+        <article class="project-card">
+          <h3>Fetch &amp; Render</h3>
+          <p>A small front-end exercise for fetching and displaying data in the browser.</p>
+          <a href="https://github.com/divijatatapudi-svg/Fetch-Render" target="_blank" rel="noopener noreferrer" aria-label="View Fetch and Render repository on GitHub">View repository <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+    </section>
+  </main>
 
-
-    <!-- Main Content -->
-    <main id="top">
-
-        <!-- About Section -->
-        <section id="about" class="about">
-
-            <p class="intro">WELCOME TO MY PORTFOLIO</p>
-
-            <h1>Hi, I'm Divija!</h1>
-
-            <h2>Aspiring Software Developer</h2>
-
-            <p>
-                I am a Computer Science student passionate about
-                technology, programming, Artificial Intelligence,
-                and web development.
-
-                I enjoy learning new technologies, improving my
-                problem-solving skills, and building projects
-                through hands-on practice.
-            </p>
-
-            <a href="#projects" class="button">
-                Explore My Projects
-            </a>
-
-        </section>
-
-
-        <!-- Projects Section -->
-        <section id="projects" class="projects">
-
-            <h2>My Projects</h2>
-
-            <p>
-                Here are some programming projects and exercises
-                I have worked on while learning.
-            </p>
-
-            <div class="project-grid">
-
-                <!-- Project 1 -->
-                <article class="project-card">
-
-                    <h3>Python Practice Collection</h3>
-
-                    <p>
-                        A collection of Python programs covering
-                        variables, data types, operators,
-                        conditional statements, loops,
-                        functions, and problem-solving.
-                    </p>
-
-                    <a href="https://github.com/divijatatapudi-svg/devfolio/blob/main/projects/python_practice.py"
-                       target="_blank" rel="noopener noreferrer">
-                        View Project
-                    </a>
-
-                </article>
-
-
-                <!-- Project 2 -->
-                <article class="project-card">
-
-                    <h3>Matrix Cell Swap</h3>
-
-                    <p>
-                        A Python programming exercise that
-                        exchanges the values of two selected
-                        cells in a 3 × 3 matrix.
-                    </p>
-
-                    <a href="https://github.com/divijatatapudi-svg/devfolio/blob/main/projects/matrix_cell_swap.py"
-                       target="_blank" rel="noopener noreferrer">
-                        View Project
-                    </a>
-
-                </article>
-
-
-                <!-- Project 3 -->
-                <article class="project-card">
-
-                    <h3>Developer Portfolio</h3>
-
-                    <p>
-                        My personal responsive portfolio website
-                        built using semantic HTML, CSS variables,
-                        Flexbox, CSS Grid, and media queries.
-                    </p>
-
-                    <a href="#top">
-                        View Portfolio
-                    </a>
-
-                </article>
-
-            </div>
-
-        </section>
-
-    </main>
-
-
-    <!-- Contact Section -->
-    <footer id="contact">
-
-        <h2>Let's Connect!</h2>
-
-        <p>
-            Feel free to connect with me through
-            my professional profiles.
-        </p>
-
-        <div class="contact-links">
-
-            <a href="mailto:divijatatapudi@gmail.com">
-                Email
-            </a>
-
-            <a href="https://github.com/divijatatapudi-svg"
-            target="_blank" rel="noopener noreferrer">
-                GitHub
-            </a>
-
-            <a href="https://www.linkedin.com/in/divija-tatapudi-10a4bb439/"
-               target="_blank" rel="noopener noreferrer">
-                LinkedIn
-            </a>
-
-        </div>
-
-        <p class="copyright">
-            © 2026 Divija. All rights reserved.
-        </p>
-
-    </footer>
-
+  <footer id="contact" class="site-footer">
+    <div>
+      <p class="section-label">Contact</p>
+      <h2>Let's connect.</h2>
+      <a class="github-link" href="https://github.com/divijatatapudi-svg" target="_blank" rel="noopener noreferrer" aria-label="Visit Divija's public GitHub profile">GitHub profile <span aria-hidden="true">→</span></a>
+    </div>
+  </footer>
 </body>
 </html>
